@@ -32,7 +32,7 @@ file://lambdaAssumeRolePolicyDocument.json --description 'Allows Lambda access K
 and AWS services.'
 
  Output
-{
+> {
 } }
 "Role": {
     "AssumeRolePolicyDocument": {
