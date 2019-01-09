@@ -62,7 +62,7 @@ Below is content of json file used to create lambda-kms service role.
                 {
                     "Action": "sts:AssumeRole",
                     "Effect": "Allow",
-                    "Principal": {`
+                    "Principal": {
                         "Service": "lambda.amazonaws.com"
                     }
 } ] 
