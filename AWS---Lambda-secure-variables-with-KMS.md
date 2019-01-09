@@ -4,7 +4,7 @@ Create Lambda service role with access to KMS. This role needs to be added to KM
 In Sagepay-logs AWS account this service role is named service-role/lambda-kms. Modify Lambda python code to decrypt variables from KMS
 ### Python Lambda to add
 1. Function to decrypt environment variables
-      import boto3
+>       import boto3
       from base64 import b64decode
       def decryptcreds():
           global DECRYPTED_PASS
@@ -13,7 +13,7 @@ In Sagepay-logs AWS account this service role is named service-role/lambda-kms. 
           DECRYPTED_PASS = boto3.client('kms').decrypt(CiphertextBlob=b64decode(ENCRYPTED_PASS))
       ['Plaintext']
           ENCRYPTED_USR = os.environ['usrid']
-          DECRYPTED_USR = boto3.client('kms').decrypt(CiphertextBlob=b64decode(ENCRYPTED_USR))['Plaintext']
+>           DECRYPTED_USR = boto3.client('kms').decrypt(CiphertextBlob=b64decode(ENCRYPTED_USR))['Plaintext']
 2. find lambda handler and add decryption call. Look for the line starting with:
       def lambda_handler(event, context):
 3. insert decryption function call
