@@ -33,25 +33,25 @@ Service role which runs lambda need to have access to KMS. Here is short CLI com
 
 Output:
 
-` {`
-`} }`
-`"Role": {`
-    `"AssumeRolePolicyDocument": {`
-    `"Version": "2012-10-17",`
-    `"Statement": [`
-        `{`
-            `"Action": "sts:AssumeRole",`
-            `"Effect": "Allow",`
-            `"Principal": {`
-                `"Service": "lambda.amazonaws.com"`
-            `}`
-`} ]`
-`},`
-`"RoleId": "AROAJSCHGKUSR5PHCKB6Q",`
-`"CreateDate": "2018-12-24T12:15:41Z",`
-`"RoleName": "lambda-kms",`
-`"Path": "/service-role/",`
-`"Arn": "arn:aws:iam::784990508964:role/service-role/lambda-kms"`
+` {
+} }
+"Role": {
+    "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Action": "sts:AssumeRole",
+            "Effect": "Allow",
+            "Principal": {
+                "Service": "lambda.amazonaws.com"
+            }
+} ]
+},
+"RoleId": "AROAJSCHGKUSR5PHCKB6Q",
+"CreateDate": "2018-12-24T12:15:41Z",
+"RoleName": "lambda-kms",
+"Path": "/service-role/",
+"Arn": "arn:aws:iam::784990508964:role/service-role/lambda-kms"`
 ### lambdaAssumeRolePolicyDocument.json
 Below is content of json file used to create lambda-kms service role.
 
