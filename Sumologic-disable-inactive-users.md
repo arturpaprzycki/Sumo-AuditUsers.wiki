@@ -37,7 +37,7 @@ pasapi - SumoLogic API password
 3. Select your CloudWatch Log Group i.e. /aws/lambda/Sumo-UserAudit
 4. Go to 'Actions' and select 'Stream to AWS Lambda'
 5. Select Lambda Function - 'log-to-sumologic'.
-** Note: If you do not have 'log-to-sumologic' function check HERE, how to send CloudWatch logs to Sumo. **
+**Note: If you do not have 'log-to-sumologic' function check HERE, how to send CloudWatch logs to Sumo.**
 6. Click 'Next'
 7. Log Format - JSON
 8. Click 'Next' and 'Start Streaming'. Now every time Lambda is running log output will be sent to sumologic.
