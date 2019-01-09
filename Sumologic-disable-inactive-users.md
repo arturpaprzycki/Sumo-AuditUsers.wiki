@@ -7,7 +7,7 @@ This document describe how to run Python script to disable inactive users in Sum
 4. Give Name i.e. 'Sumo-UserAudit'
 5. Pick runtime - Python 3.7
 6. Role - Choose an existing role, and then 'service-role/lambda-kms'.
-**** Note: If you do not have role check AWS - Lambda secure variables with KMS
+**Note: If you do not have role check AWS - Lambda secure variables with KMS** 
 7. Click 'Create Function'.
 8. In Function code, section Code entry type, select Upload a .zip file
 9. Upload Sumo-UserAudit.zip
