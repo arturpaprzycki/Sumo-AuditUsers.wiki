@@ -55,7 +55,7 @@ Output:
 ### lambdaAssumeRolePolicyDocument.json
 Below is content of json file used to create lambda-kms service role.
 
-`
+>
 {
             "Version": "2012-10-17",
             "Statement": [
@@ -67,7 +67,7 @@ Below is content of json file used to create lambda-kms service role.
                     }
 } ] 
 
-`
+
 ### Create new role AWS CLI 
 https://docs.aws.amazon.com/cli/latest/reference/iam/create-role.html
 
