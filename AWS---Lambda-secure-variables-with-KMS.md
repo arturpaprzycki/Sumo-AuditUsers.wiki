@@ -67,6 +67,6 @@ Related articles
 CloudWatch Logs to SumoLogic
 AWS - Lambda secure variables with KMS
 }
-    Create new role AWS CLI https://docs.aws.amazon.com/cli/latest/reference/iam/create-role.html
-   
- aws - OSSEC Amazon Linux
+### Create new role AWS CLI 
+https://docs.aws.amazon.com/cli/latest/reference/iam/create-role.html
+
