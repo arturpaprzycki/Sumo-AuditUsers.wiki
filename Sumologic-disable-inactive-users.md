@@ -1,13 +1,13 @@
 
 This document describe how to run Python script to disable inactive users in Sumo Logic who did not logged in for 90 days. Script uses Sumo Logic API and is runing as AWS Lambda function. Results are logged to CloudWatch and sent to SumoLogic.
-# Step-by-step guide AWS Lambda.
+## Step-by-step guide AWS Lambda.
 1. Login to AWS console and go to AWS Lambda
 2. Create function
 3. Author from Scratch
 4. Give Name i.e. 'Sumo-UserAudit'
 5. Pick runtime - Python 3.7
 6. Role - Choose an existing role, and then 'service-role/lambda-kms'.
-## Note: If you do not have role check AWS - Lambda secure variables with KMS
+### Note: If you do not have role check AWS - Lambda secure variables with KMS
 7. Click 'Create Function'.
 8. In Function code, section Code entry type, select Upload a .zip file
 9. Upload Sumo-UserAudit.zip
@@ -25,13 +25,13 @@ pasapi - SumoLogic API password
 16. Click Encrypt next to key values, you want to encrypt.
 17. In Basic Settings section add Description and Timeout 10s.
 18. Save function.
-# AWS Lambda test
+## AWS Lambda test
 1. Configure test event, click Test and the top of page. New popup window appears.
 2. Use default Event Template 'Hello World'
 3. Event name - Test
 4. Remove content between {} in the body, click Create.
 5. Press 'Test' to test your Lambda
-# Send CloudWatch Logs to SumoLogic
+## Send CloudWatch Logs to SumoLogic
 1. Create in SumoLogic hosted HTTP listener to collect CloudWatch logs. Check
 2. In AWS CloudWatch, go to Logs
 3. Select your CloudWatch Log Group i.e. /aws/lambda/Sumo-UserAudit
