@@ -55,8 +55,7 @@ Output:
 ### lambdaAssumeRolePolicyDocument.json
 Below is content of json file used to create lambda-kms service role.
 
->
-{
+>{
             "Version": "2012-10-17",
             "Statement": [
                 {
