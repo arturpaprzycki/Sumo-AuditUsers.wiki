@@ -15,11 +15,11 @@ In Sagepay-logs AWS account this service role is named service-role/lambda-kms. 
           ENCRYPTED_USR = os.environ['usrid']
           DECRYPTED_USR = boto3.client('kms').decrypt(CiphertextBlob=b64decode(ENCRYPTED_USR))['Plaintext']
 2. find lambda handler and add decryption call. Look for the line starting with:
-      def lambda_handler(event, context):
+>       def lambda_handler(event, context):
 3. insert decryption function call
-      decryptcreds()
+>       decryptcreds()
 4. replace existing plain text envrionment variables call
-          usrid = os.environ.get('usrid')
+ >          usrid = os.environ.get('usrid')
           pwd = os.environ.get('pwd')
 5. with variables decrypted from KMS by decrypt() function
           usrid = DECRYPTED_USR
