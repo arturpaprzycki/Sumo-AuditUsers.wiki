@@ -7,7 +7,7 @@ This document describe how to run Python script to disable inactive users in Sum
 4. Give Name i.e. 'Sumo-UserAudit'
 5. Pick runtime - Python 3.7
 6. Role - Choose an existing role, and then 'service-role/lambda-kms'.
-### Note: If you do not have role check AWS - Lambda secure variables with KMS
+**** Note: If you do not have role check AWS - Lambda secure variables with KMS
 7. Click 'Create Function'.
 8. In Function code, section Code entry type, select Upload a .zip file
 9. Upload Sumo-UserAudit.zip
@@ -37,7 +37,7 @@ pasapi - SumoLogic API password
 3. Select your CloudWatch Log Group i.e. /aws/lambda/Sumo-UserAudit
 4. Go to 'Actions' and select 'Stream to AWS Lambda'
 5. Select Lambda Function - 'log-to-sumologic'.
-## Note: If you do not have 'log-to-sumologic' function check HERE, how to send CloudWatch logs to Sumo.
+**** Note: If you do not have 'log-to-sumologic' function check HERE, how to send CloudWatch logs to Sumo.
 6. Click 'Next'
 7. Log Format - JSON
 8. Click 'Next' and 'Start Streaming'. Now every time Lambda is running log output will be sent to sumologic.
