@@ -27,49 +27,46 @@ In Sagepay-logs AWS account this service role is named service-role/lambda-kms. 
 ### Lambda service role with access to KMS
 Service role which runs lambda need to have access to KMS. Here is short CLI command to create service role lambda-kms
 **Example:**
-> aws iam create-role --path /service-role/ --role-name lambda-kms --assume-role-policy-document
-file://lambdaAssumeRolePolicyDocument.json --description 'Allows Lambda access KMS, Qualys Reports, Sumo,
-and AWS services.'
+``aws iam create-role --path /service-role/ --role-name lambda-kms --assume-role-policy-document``
+``file://lambdaAssumeRolePolicyDocument.json --description 'Allows Lambda access KMS, Qualys Reports, Sumo,``
+``and AWS services.'``
 
 Output:
 
- {
-} }
-"Role": {
-    "AssumeRolePolicyDocument": {
-    "Version": "2012-10-17",
-    "Statement": [
-        {
-            "Action": "sts:AssumeRole",
-            "Effect": "Allow",
-            "Principal": {
-                "Service": "lambda.amazonaws.com"
-            }
-} ]
-},
-"RoleId": "AROAJSCHGKUSR5PHCKB6Q",
-"CreateDate": "2018-12-24T12:15:41Z",
-"RoleName": "lambda-kms",
-"Path": "/service-role/",
-"Arn": "arn:aws:iam::784990508964:role/service-role/lambda-kms"
+` {`
+`} }`
+`"Role": {`
+    `"AssumeRolePolicyDocument": {`
+    `"Version": "2012-10-17",`
+    `"Statement": [`
+        `{`
+            `"Action": "sts:AssumeRole",`
+            `"Effect": "Allow",`
+            `"Principal": {`
+                `"Service": "lambda.amazonaws.com"`
+            `}`
+`} ]`
+`},`
+`"RoleId": "AROAJSCHGKUSR5PHCKB6Q",`
+`"CreateDate": "2018-12-24T12:15:41Z",`
+`"RoleName": "lambda-kms",`
+`"Path": "/service-role/",`
+`"Arn": "arn:aws:iam::784990508964:role/service-role/lambda-kms"`
 ### lambdaAssumeRolePolicyDocument.json
 Below is content of json file used to create lambda-kms service role.
 
- {
-            "Version": "2012-10-17",
-            "Statement": [
-                {
-                    "Action": "sts:AssumeRole",
-                    "Effect": "Allow",
-                    "Principal": {
-                        "Service": "lambda.amazonaws.com"
-                    }
-} ] 
+` {`
+            `"Version": "2012-10-17",`
+            `"Statement": [`
+                `{`
+                    `"Action": "sts:AssumeRole",`
+                    `"Effect": "Allow",`
+                    `"Principal": {`
+                        `"Service": "lambda.amazonaws.com"`
+                    `}`
+`} ] `
 
-Related articles
-CloudWatch Logs to SumoLogic
-AWS - Lambda secure variables with KMS
-}
+
 ### Create new role AWS CLI 
 https://docs.aws.amazon.com/cli/latest/reference/iam/create-role.html
 
