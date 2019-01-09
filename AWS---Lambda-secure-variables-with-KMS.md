@@ -4,7 +4,7 @@ Create Lambda service role with access to KMS. This role needs to be added to KM
 In Sagepay-logs AWS account this service role is named service-role/lambda-kms. Modify Lambda python code to decrypt variables from KMS
 ### Python Lambda to add
 1. Function to decrypt environment variables
->        import boto3
+>     import boto3
       from base64 import b64decode
       def decryptcreds():
           global DECRYPTED_PASS
@@ -19,15 +19,15 @@ In Sagepay-logs AWS account this service role is named service-role/lambda-kms. 
 3. insert decryption function call
 >       decryptcreds()
 4. replace existing plain text envrionment variables call
- >          usrid = os.environ.get('usrid')
-          pwd = os.environ.get('pwd')
+>          usrid = os.environ.get('usrid')
+           pwd = os.environ.get('pwd')
 5. with variables decrypted from KMS by decrypt() function
-          usrid = DECRYPTED_USR
-          pwd = DECRYPTED_PASS
+>          usrid = DECRYPTED_USR
+           pwd = DECRYPTED_PASS
 ### Lambda service role with access to KMS
 Service role which runs lambda need to have access to KMS. Here is short CLI command to create service role lambda-kms
 **Example:**
-aws iam create-role --path /service-role/ --role-name lambda-kms --assume-role-policy-document
+> aws iam create-role --path /service-role/ --role-name lambda-kms --assume-role-policy-document
 file://lambdaAssumeRolePolicyDocument.json --description 'Allows Lambda access KMS, Qualys Reports, Sumo,
 and AWS services.'
 
