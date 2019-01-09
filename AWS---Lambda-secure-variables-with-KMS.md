@@ -53,7 +53,7 @@ and AWS services.'
 "Arn": "arn:aws:iam::784990508964:role/service-role/lambda-kms"
 ### lambdaAssumeRolePolicyDocument.json
 Below is content of json file used to create lambda-kms service role.
-{
+> {
             "Version": "2012-10-17",
             "Statement": [
                 {
@@ -62,7 +62,7 @@ Below is content of json file used to create lambda-kms service role.
                     "Principal": {
                         "Service": "lambda.amazonaws.com"
                     }
-} ]
+} ]> 
 Related articles
 CloudWatch Logs to SumoLogic
 AWS - Lambda secure variables with KMS
